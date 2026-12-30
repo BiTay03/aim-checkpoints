@@ -1,0 +1,18 @@
+{"id": "A01", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm bị viết sai chính tả 'Thanh toàn' thay vì 'Thanh toán', đây là lỗi thẩm mỹ nhỏ không ảnh hưởng đến chức năng.\"}"}
+{"id": "A02", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút 'Huỷ' và 'Lưu' có màu khó phân biệt, gây bất tiện thẩm mỹ nhỏ trên giao diện.\"}"}
+{"id": "A03", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm hiển thị chính tả sai 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A04", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A05", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút 'Huỷ' và 'Lưu' có màu sắc khó phân biệt, gây bất tiện thẩm mỹ nhỏ cho người dùng.\"}"}
+{"id": "A06", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm bị viết sai chính tả 'Thanh toàn' thay vì 'Thanh toán', đây là lỗi thẩm mỹ nhỏ trên giao diện.\"}"}
+{"id": "A07", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút Huỷ và Lưu có màu sắc khó phân biệt, gây bất tiện thẩm mỹ nhỏ cho người dùng.\"}"}
+{"id": "A08", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm hiển thị sai chính tả 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A09", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu sắc của nút 'Huỷ' và nút 'Lưu' khó phân biệt là lỗi thẩm mỹ nhỏ trên giao diện, không ảnh hưởng đến chức năng.\"}"}
+{"id": "A10", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Trang chủ hiển thị sai chính tả 'Liên hê' thay vì 'Liên hệ', đây là lỗi thẩm mỹ nhỏ trên giao diện.\"}"}
+{"id": "A11", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu nút 'Huỷ' và nút 'Lưu' khó phân biệt là lỗi thẩm mỹ nhỏ trên giao diện, không ảnh hưởng chức năng.\"}"}
+{"id": "A12", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S1\", \"reason\": \"Người dùng có thể xem hóa đơn của khách hàng khác chỉ bằng cách thay đổi id trên URL, đây là lỗ hổng kiểm soát truy cập nghiêm trọng làm lộ dữ liệu nhạy cảm.\"}"}
+{"id": "A13", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị viết sai chính tả 'Thanh toàn' thay vì 'Thanh toán', đây là lỗi thẩm mỹ không ảnh hưởng chức năng.\"}"}
+{"id": "A14", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm hiển thị sai chính tả 'Thanh toàn' thay vì 'Thanh toán' trên giao diện.\"}"}
+{"id": "A15", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm hiển thị sai chính tả 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A16", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm hiển thị sai chính tả 'Thanh toàn' thay vì 'Thanh toán', đây là lỗi thẩm mỹ trên giao diện.\"}"}
+{"id": "A17", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nút bấm, không ảnh hưởng chức năng hay dữ liệu.\"}"}
+{"id": "A18", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm bị viết sai chính tả 'Thanh toàn' thay vì 'Thanh toán', đây là lỗi thẩm mỹ nhỏ không ảnh hưởng chức năng.\"}"}

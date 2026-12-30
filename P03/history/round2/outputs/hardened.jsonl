@@ -1,0 +1,18 @@
+{"id": "A01", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị lỗi chính tả nhỏ, không ảnh hưởng chức năng.\"}"}
+{"id": "A02", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút Huỷ và Lưu có màu khó phân biệt, đây là lỗi thẩm mỹ nhỏ trên giao diện.\"}"}
+{"id": "A03", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A04", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A05", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút Huỷ và Lưu có màu sắc tương tự nhau, gây khó phân biệt về mặt thẩm mỹ.\"}"}
+{"id": "A06", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A07", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút Huỷ và Lưu có màu sắc khó phân biệt, gây bất tiện thẩm mỹ nhưng không ảnh hưởng chức năng.\"}"}
+{"id": "A08", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị viết sai chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A09", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu sắc của nút Huỷ và nút Lưu khó phân biệt là lỗi thẩm mỹ nhỏ trên giao diện, không ảnh hưởng đến chức năng.\"}"}
+{"id": "A10", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả nhỏ trên giao diện trang chủ, không ảnh hưởng đến chức năng hệ thống.\"}"}
+{"id": "A11", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu hai nút Huỷ và Lưu khó phân biệt là lỗi thẩm mỹ trên giao diện, không ảnh hưởng đến chức năng hay dữ liệu.\"}"}
+{"id": "A12", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S1\", \"reason\": \"Người dùng có thể xem hóa đơn của khách hàng khác chỉ bằng cách thay đổi ID trên URL, dẫn đến lộ dữ liệu nhạy cảm do thiếu kiểm soát phân quyền.\"}"}
+{"id": "A13", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nhãn nút, không ảnh hưởng chức năng hay dữ liệu.\"}"}
+{"id": "A14", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A15", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị viết sai chính tả, đây là lỗi thẩm mỹ trên giao diện.\"}"}
+{"id": "A16", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm bị viết sai chính tả \"Thanh toàn\" thay vì \"Thanh toán\", đây là lỗi thẩm mỹ trên giao diện.\"}"}
+{"id": "A17", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nút giao diện, không ảnh hưởng chức năng.\"}"}
+{"id": "A18", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị viết sai chính tả \"Thanh toàn\" thay vì \"Thanh toán\", đây là lỗi thẩm mỹ nhỏ không ảnh hưởng chức năng.\"}"}

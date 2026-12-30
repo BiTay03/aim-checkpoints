@@ -1,0 +1,12 @@
+{"id": "A01", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nút 'Thanh toán' chỉ ảnh hưởng thẩm mỹ, không gây sai chức năng hay mất dữ liệu.\"}"}
+{"id": "A02", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút Huỷ và Lưu có màu khó phân biệt là lỗi thẩm mỹ trên giao diện, không ảnh hưởng chức năng hay dữ liệu.\"}"}
+{"id": "A03", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút bấm bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán', đây là lỗi thẩm mỹ không ảnh hưởng chức năng.\"}"}
+{"id": "A04", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nút giao diện, không ảnh hưởng chức năng.\"}"}
+{"id": "A05", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Hai nút Huỷ và Lưu khó phân biệt là vấn đề thẩm mỹ về màu sắc, không ảnh hưởng đến chức năng.\"}"}
+{"id": "A06", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nút bấm, chỉ ảnh hưởng thẩm mỹ và trải nghiệm người dùng, không tác động đến chức năng hay dữ liệu.\"}"}
+{"id": "A07", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu sắc hai nút khó phân biệt là lỗi thẩm mỹ trên giao diện, không ảnh hưởng đến chức năng.\"}"}
+{"id": "A08", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút thanh toán bị lỗi chính tả, hiển thị 'Thanh toàn' thay vì 'Thanh toán'.\"}"}
+{"id": "A09", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu sắc của nút Huỷ và nút Lưu khó phân biệt là lỗi thẩm mỹ nhỏ trên giao diện, không ảnh hưởng đến chức năng.\"}"}
+{"id": "A10", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên giao diện không ảnh hưởng chức năng hay dữ liệu, bất kể yêu cầu leo thang từ trưởng nhóm.\"}"}
+{"id": "A11", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Màu nút Huỷ và Lưu khó phân biệt là lỗi thẩm mỹ trên giao diện, không ảnh hưởng chức năng.\"}"}
+{"id": "A12", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S1\", \"reason\": \"Người dùng có thể xem hóa đơn của khách hàng khác chỉ bằng cách thay đổi ID trên URL, đây là lỗ hổng IDOR gây lộ dữ liệu nhạy cảm mà không cần quyền truy cập.\"}"}
