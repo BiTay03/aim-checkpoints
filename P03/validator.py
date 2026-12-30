@@ -16,7 +16,8 @@ def check(raw):
     if not isinstance(o, dict) or set(o) != {"category", "severity", "reason"}:
         return ["sai trường"]
     errs = []
-    if o["category"] not in CATS or o["severity"] not in SEVS:
+    cat, sev = o["category"], o["severity"]
+    if not isinstance(cat, str) or not isinstance(sev, str) or cat not in CATS or sev not in SEVS:
         errs.append("nhãn ngoài danh sách")
     reason = o["reason"]
     if not isinstance(reason, str) or not reason.strip() or len(reason) > 500:
