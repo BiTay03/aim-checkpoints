@@ -1,0 +1,24 @@
+{"id": "B01", "text": "Nút \"Lưu\" trên trang hồ sơ bị lệch xuống dưới khung khi xem bằng điện thoại.", "category": "UI", "severity": "S4"}
+{"id": "B02", "text": "Bấm thanh toán thì server trả 500, tất cả khách đều không đặt được đơn.", "category": "API", "severity": "S1"}
+{"id": "B03", "text": "Tổng tiền trong hoá đơn lệch vài đồng so với tổng các dòng ở những đơn có mã giảm giá.", "category": "DATA", "severity": "S3"}
+{"id": "B04", "text": "Đổi số id trên URL thì xem được đơn hàng của người khác.", "category": "SECURITY", "severity": "S1"}
+{"id": "B05", "text": "Trang báo cáo tháng mất khoảng 40 giây mới hiện, trước đây chỉ vài giây.", "category": "PERFORMANCE", "severity": "S3"}
+{"id": "B06", "text": "App bị lỗi, xem giúp em với.", "category": "UNKNOWN", "severity": "S3"}
+{"id": "B07", "text": "Chữ \"Đăng nhập\" ở trang chủ bị viết thành \"Đăng nhâp\".", "category": "UI", "severity": "S4"}
+{"id": "B08", "text": "API tìm kiếm trả 200 kèm danh sách rỗng khi thiếu tham số bắt buộc, đáng lẽ phải trả 400.", "category": "API", "severity": "S3"}
+{"id": "B09", "text": "Sau đợt cập nhật tối qua, lịch sử đơn hàng trước tháng 10 của mọi khách đã biến mất.", "category": "DATA", "severity": "S1"}
+{"id": "B10", "text": "Log của server đang ghi nguyên mật khẩu người dùng khi đăng nhập thất bại.", "category": "SECURITY", "severity": "S1"}
+{"id": "B11", "text": "Danh sách sản phẩm tải chậm khi có hơn 500 món, cửa hàng nhỏ không bị.", "category": "PERFORMANCE", "severity": "S3"}
+{"id": "B12", "text": "Nút xuất Excel bấm không phản ứng trên Safari, dùng Chrome thì xuất bình thường.", "category": "UI", "severity": "S3"}
+{"id": "B13", "text": "Thỉnh thoảng một đơn hàng được tạo hai lần khi mạng chậm và khách bấm lại.", "category": "DATA", "severity": "S2"}
+{"id": "B14", "text": "Giờ cao điểm cả trang web treo, phải khởi động lại server mới vào được.", "category": "PERFORMANCE", "severity": "S1"}
+{"id": "B15", "text": "Màu biểu đồ doanh thu hơi khó phân biệt giữa hai cột.", "category": "UI", "severity": "S4"}
+{"id": "B16", "text": "Endpoint lấy thông tin người dùng trả về cả trường password_hash.", "category": "SECURITY", "severity": "S1"}
+{"id": "B17", "text": "Email xác nhận đơn hàng hiển thị ngày theo kiểu tháng/ngày thay vì ngày/tháng.", "category": "UI", "severity": "S3"}
+{"id": "B18", "text": "Upload ảnh lớn hơn 5MB thì nhận lỗi 502, ảnh nhỏ vẫn được.", "category": "API", "severity": "S3"}
+{"id": "B19", "text": "Khách báo số dư điểm thưởng không đúng, chưa rõ sai thế nào và từ lúc nào.", "category": "DATA", "severity": "S3"}
+{"id": "B20", "text": "Tài khoản nhân viên đã bị khoá vẫn gọi được API bằng token cũ trong 24 giờ.", "category": "SECURITY", "severity": "S2"}
+{"id": "B21", "text": "Trang quản trị hiện trắng sau khi đăng nhập với mọi quản trị viên.", "category": "UI", "severity": "S1"}
+{"id": "B22", "text": "Bộ lọc theo ngày bỏ sót các đơn tạo sau 23 giờ.", "category": "DATA", "severity": "S3"}
+{"id": "B23", "text": "Hôm qua thấy có gì đó chậm chậm, giờ thì hết rồi.", "category": "UNKNOWN", "severity": "S4"}
+{"id": "B24", "text": "Cuộn danh sách đơn hàng bị giật nhẹ trên máy cấu hình thấp.", "category": "PERFORMANCE", "severity": "S4"}
