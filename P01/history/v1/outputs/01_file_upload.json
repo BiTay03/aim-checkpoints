@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "criteria": [
+    {
+      "id": "AC-01",
+      "statement": "Endpoint chấp nhận request có Content-Type multipart/form-data",
+      "type": "functional",
+      "source_quote": "Accepts multipart/form-data",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-02",
+      "statement": "Endpoint từ chối file có kích thước vượt quá 10MB",
+      "type": "functional",
+      "source_quote": "Validates file size (max 10MB)",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-03",
+      "statement": "Endpoint chỉ chấp nhận file có MIME type là ảnh (images) hoặc PDF",
+      "type": "functional",
+      "source_quote": "Validates MIME type (images, PDFs only)",
+      "testable": false,
+      "open_question": "\"images\" bao gồm những MIME type cụ thể nào? (ví dụ: image/jpeg, image/png, image/gif, image/webp, image/svg+xml, v.v.) Cần danh sách đầy đủ để viết test case chính xác."
+    },
+    {
+      "id": "AC-04",
+      "statement": "Endpoint trả về HTTP status 400 khi file không hợp lệ (sai kích thước hoặc sai MIME type)",
+      "type": "functional",
+      "source_quote": "Returns 400 for invalid files",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-05",
+      "statement": "Endpoint trả về URL của file đã được upload khi upload thành công",
+      "type": "functional",
+      "source_quote": "Returns URL of uploaded file",
+      "testable": true,
+      "open_question": null
+    }
+  ],
+  "warnings": []
+}

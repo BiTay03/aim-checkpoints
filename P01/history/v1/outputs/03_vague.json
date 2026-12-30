@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "criteria": [
+    {
+      "id": "AC-01",
+      "statement": "Trang tìm kiếm sách cho phép người dùng lọc kết quả theo tác giả.",
+      "type": "functional",
+      "source_quote": "Trang tìm kiếm sách cho phép lọc theo tác giả.",
+      "testable": true,
+      "open_question": null
+    },
+    {
+      "id": "AC-02",
+      "statement": "Kết quả tìm kiếm phải hiện ra thật nhanh.",
+      "type": "non_functional",
+      "source_quote": "Kết quả phải hiện ra thật nhanh",
+      "testable": false,
+      "open_question": "Ngưỡng thời gian phản hồi cụ thể là bao nhiêu (ví dụ: dưới X giây/mili-giây) để xác định 'nhanh'?"
+    },
+    {
+      "id": "AC-03",
+      "statement": "Giao diện trang tìm kiếm sách phải dễ dùng.",
+      "type": "non_functional",
+      "source_quote": "giao diện dễ dùng",
+      "testable": false,
+      "open_question": "Tiêu chí cụ thể nào được dùng để đánh giá 'dễ dùng' (ví dụ: điểm SUS, số bước thao tác tối đa, kết quả usability test)?"
+    }
+  ],
+  "warnings": []
+}

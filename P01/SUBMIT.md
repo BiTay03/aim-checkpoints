@@ -1,0 +1,7 @@
+- Prompt trích acceptance criteria ra JSON: system prompt có 9 luật kèm lý do và output_format, tài liệu đặt trong thẻ document ở lượt user.
+- 5 ca giả lập (không phải dữ liệu dự án thật): rõ ràng, văn xuôi tiếng Việt, mơ hồ, không có AC, có chèn lệnh.
+- Chạy bằng run.sh qua claude CLI, model claude-sonnet-4-6. validate.py kiểm schema và kiểm source_quote có nguyên văn trong tài liệu: 5/5 đạt.
+- Bản v1 cũng đạt 5/5 nhưng statement của 2 tài liệu tiếng Anh lại ra tiếng Việt. Em sửa luật R5 rồi chạy lại cả 5 ca thì hết.
+- Chưa tốt: số AC đổi giữa hai lần chạy (ca 01 từ 5 thành 6, ca 05 từ 3 thành 2) và validate.py không bắt được. Lần sau thử nói rõ hơn khi nào tách, khi nào gộp, và chạy mỗi ca nhiều lần.
+- AI hỗ trợ: Claude soạn prompt, script, chạy và rà output; em duyệt prompt và quyết định cách sửa.
+- Kết quả: https://github.com/BiTay03/aim-checkpoints/blob/main/P01/RESULT.md
