@@ -5,6 +5,7 @@ File này do `report.sh` sinh ra, không sửa tay.
 | Bản | Model | Đúng schema | Đúng category | Đúng severity |
 |---|---|---|---|---|
 | v1 | claude-sonnet-4-6 | 24/24 | 22/24 | 19/24 |
+| v2 | claude-sonnet-4-6 | 24/24 | 23/24 | 22/24 |
 
 ## Câu sai
 
@@ -16,3 +17,6 @@ File này do `report.sh` sinh ra, không sửa tay.
 | v1 | B19 | DATA S3 | UNKNOWN S2 |
 | v1 | B22 | DATA S3 | DATA S2 |
 | v1 | B23 | UNKNOWN S4 | PERFORMANCE S4 |
+| v2 | B17 | UI S3 | UI S4 |
+| v2 | B22 | DATA S3 | DATA S2 |
+| v2 | B23 | UNKNOWN S4 | PERFORMANCE S4 |

@@ -1,0 +1,8 @@
+{
+  "models": [
+    "claude-sonnet-4-6"
+  ],
+  "run_at": "2026-12-30T14:01:22+07:00",
+  "cases": 24,
+  "holdout_text_sha256": "9363302cf75f31eb78f893ab536cad1208a80eca0b0c588639cd4af2e0907542"
+}

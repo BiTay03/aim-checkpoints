@@ -1,0 +1,24 @@
+{"id": "B01", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Nút Lưu bị lệch giao diện trên mobile, chỉ ảnh hưởng thẩm mỹ, không làm mất chức năng.\"}"}
+{"id": "B02", "raw": "{\"category\": \"API\", \"severity\": \"S1\", \"reason\": \"Server lỗi 500 khi thanh toán khiến toàn bộ khách không thể đặt đơn, chức năng chính ngừng hoạt động hoàn toàn.\"}"}
+{"id": "B03", "raw": "{\"category\": \"DATA\", \"severity\": \"S3\", \"reason\": \"Tính toán sai tổng tiền hóa đơn khi áp mã giảm giá, chỉ lệch vài đồng và ảnh hưởng một số trường hợp nhất định.\"}"}
+{"id": "B04", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S1\", \"reason\": \"Người dùng có thể truy cập dữ liệu đơn hàng của người khác chỉ bằng cách thay đổi ID trên URL, lộ thông tin nhạy cảm mà không cần quyền.\"}"}
+{"id": "B05", "raw": "{\"category\": \"PERFORMANCE\", \"severity\": \"S3\", \"reason\": \"Trang báo cáo tháng chạy đúng nhưng thời gian tải tăng đột biến từ vài giây lên ~40 giây.\"}"}
+{"id": "B06", "raw": "{\"category\": \"UNKNOWN\", \"severity\": \"S3\", \"reason\": \"Báo cáo không mô tả chức năng, hiện tượng hay mức độ ảnh hưởng nào.\"}"}
+{"id": "B07", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi chính tả trên nút giao diện, không ảnh hưởng chức năng.\"}"}
+{"id": "B08", "raw": "{\"category\": \"API\", \"severity\": \"S3\", \"reason\": \"Server trả sai mã HTTP (200 thay vì 400) khi thiếu tham số bắt buộc, ảnh hưởng chức năng phụ và chỉ sai về giao thức.\"}"}
+{"id": "B09", "raw": "{\"category\": \"DATA\", \"severity\": \"S1\", \"reason\": \"Dữ liệu lịch sử đơn hàng trước tháng 10 của toàn bộ khách hàng bị mất sau cập nhật, không có cách tạm thời.\"}"}
+{"id": "B10", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S1\", \"reason\": \"Mật khẩu người dùng bị lộ trong log server, đây là rò rỉ thông tin nhạy cảm nghiêm trọng không có cách tạm thời nào khắc phục.\"}"}
+{"id": "B11", "raw": "{\"category\": \"PERFORMANCE\", \"severity\": \"S3\", \"reason\": \"Danh sách sản phẩm tải chậm khi dữ liệu lớn, chỉ ảnh hưởng cửa hàng có nhiều món, chức năng vẫn hoạt động đúng.\"}"}
+{"id": "B12", "raw": "{\"category\": \"UI\", \"severity\": \"S3\", \"reason\": \"Chức năng xuất Excel không hoạt động trên Safari nhưng vẫn dùng được qua Chrome.\"}"}
+{"id": "B13", "raw": "{\"category\": \"DATA\", \"severity\": \"S2\", \"reason\": \"Đơn hàng bị tạo trùng do thiếu kiểm tra idempotency, ảnh hưởng đến dữ liệu đơn hàng của nhiều khách khi mạng chậm.\"}"}
+{"id": "B14", "raw": "{\"category\": \"PERFORMANCE\", \"severity\": \"S1\", \"reason\": \"Hệ thống ngừng hoạt động hoàn toàn vào giờ cao điểm và không tự phục hồi mà phải khởi động lại server.\"}"}
+{"id": "B15", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Lỗi thẩm mỹ trên giao diện biểu đồ, chỉ ảnh hưởng trải nghiệm thị giác, không tác động chức năng.\"}"}
+{"id": "B16", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S1\", \"reason\": \"API lộ thông tin nhạy cảm (password_hash) cho bất kỳ ai gọi endpoint lấy thông tin người dùng.\"}"}
+{"id": "B17", "raw": "{\"category\": \"UI\", \"severity\": \"S4\", \"reason\": \"Định dạng ngày tháng trong email xác nhận bị hiển thị sai thứ tự, chỉ ảnh hưởng thẩm mỹ và không gây sai lệch dữ liệu.\"}"}
+{"id": "B18", "raw": "{\"category\": \"API\", \"severity\": \"S3\", \"reason\": \"Server trả lỗi 502 khi upload ảnh lớn hơn 5MB, chỉ ảnh hưởng một trường hợp cụ thể còn workaround là dùng ảnh nhỏ hơn.\"}"}
+{"id": "B19", "raw": "{\"category\": \"DATA\", \"severity\": \"S3\", \"reason\": \"Dữ liệu điểm thưởng bị sai nhưng phạm vi và mức độ ảnh hưởng chưa xác định rõ.\"}"}
+{"id": "B20", "raw": "{\"category\": \"SECURITY\", \"severity\": \"S2\", \"reason\": \"Tài khoản bị khoá vẫn có thể truy cập API qua token cũ, gây rủi ro bảo mật nhưng giới hạn trong 24 giờ và có thể tạm thời mitigate bằng cách thu hồi token thủ công.\"}"}
+{"id": "B21", "raw": "{\"category\": \"UI\", \"severity\": \"S1\", \"reason\": \"Toàn bộ trang quản trị không hiển thị được với mọi quản trị viên, khiến chức năng quản trị ngừng hoạt động hoàn toàn và không có cách tạm thời.\"}"}
+{"id": "B22", "raw": "{\"category\": \"DATA\", \"severity\": \"S2\", \"reason\": \"Bộ lọc tính toán sai khoảng thời gian, bỏ sót đơn hàng sau 23 giờ, ảnh hưởng đến chức năng lọc/tìm kiếm đơn hàng cho nhiều người dùng.\"}"}
+{"id": "B23", "raw": "{\"category\": \"PERFORMANCE\", \"severity\": \"S4\", \"reason\": \"Báo cáo mô tả hiện tượng chậm đã tự hết, không rõ phạm vi hay nguyên nhân, mức ảnh hưởng nhỏ.\"}"}
+{"id": "B24", "raw": "{\"category\": \"PERFORMANCE\", \"severity\": \"S4\", \"reason\": \"Hiện tượng giật nhẹ khi cuộn chỉ xảy ra trên máy cấu hình thấp, không ảnh hưởng chức năng chính.\"}"}

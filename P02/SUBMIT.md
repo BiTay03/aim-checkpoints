@@ -1,0 +1,8 @@
+- Phân loại bug theo category và severity: 24 bug giả lập làm holdout cố định, nhãn do Claude điền, em xem lại 6 ca dễ cãi.
+- v1 chỉ có luật, v2 thêm 4 ví dụ (UNKNOWN, UI, API, DATA) đúng định dạng output, không trùng holdout. Cùng model claude-sonnet-4-6.
+- Kết quả: category v1 22/24, v2 23/24; severity v1 19/24, v2 22/24; cả hai đúng schema 24/24.
+- Ví dụ giúp ở báo cáo mơ hồ và ranh giới S2/S3 (B06, B18, B19), chưa giúp ở B17, B22, B23.
+- Chưa tốt: ví dụ viết sau khi xem lỗi trên chính holdout (ví dụ 4 rất giống B19) nên điểm v2 lạc quan; mỗi bản mới chạy một lần.
+- Lần sau: định nghĩa severity rõ hơn, thử trên bộ bug mới, chạy nhiều lần.
+- AI hỗ trợ: Claude soạn dữ liệu, nhãn, prompt, script và chạy; em duyệt các bước và quyết định.
+- Kết quả: https://github.com/BiTay03/aim-checkpoints/blob/main/P02/RESULT.md
