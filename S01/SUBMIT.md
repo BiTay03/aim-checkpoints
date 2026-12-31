@@ -1,0 +1,8 @@
+- Skill aim-submit-check: kiểm một checkpoint trong repo này trước khi nộp AIM, trả bảng Đạt/Chưa kèm bằng chứng, chỉ đọc. Tên trùng thư mục, description có làm gì / dùng khi nào / không dùng khi nào.
+- Cấu trúc: SKILL.md có 7 bước; lệnh kiểm chi tiết để ở references/checklist.md, chỉ đọc khi đã đủ file.
+- Chạy thử bằng claude -p, model claude-sonnet-4-6: hai câu "P02 nộp được chưa?" và "Soát SUBMIT bài P03..." tự gọi skill (2/2); câu hỏi lý thuyết và câu nhờ làm bài mới không gọi (0/2).
+- Chỗ đã sửa: lần đầu agent tìm checklist sai thư mục, em ghi đường dẫn đầy đủ trong SKILL.md.
+- Còn vướng: mới thử 4 câu, chưa so baseline; "chỉ đọc" mới là chỉ dẫn, chưa chặn bằng quyền.
+- AI hỗ trợ: Claude soạn skill, chạy thử và viết nháp phần này; em duyệt description.
+- Skill: https://github.com/BiTay03/aim-checkpoints/tree/main/.claude/skills/aim-submit-check ; chạy thử: https://github.com/BiTay03/aim-checkpoints/blob/main/S01/README.md
+- Ảnh agent gọi skill: https://github.com/BiTay03/aim-checkpoints/blob/main/S01/trigger.png
