@@ -1,5 +1,8 @@
 ---
 name: aim-submit-write
+metadata:
+  owner: BiTay03
+  version: 1.1.1
 description: >-
   Viết hoặc sửa file SUBMIT.md (phần sẽ dán vào ô Bài nộp) cho một checkpoint AIM đã làm xong. Dùng khi người dùng YÊU CẦU tạo hoặc đổi chữ: "viết SUBMIT cho P02", "soạn phần nộp", "viết lại phần bạn đã làm thế nào", "rút gọn SUBMIT". Không dùng khi chỉ hỏi bài nộp được chưa hay số có khớp không (dùng aim-submit-check); khi điền form hay bấm Nộp trên trang AIM; khi sửa README hoặc code; hay khi hỏi lý thuyết.
 ---

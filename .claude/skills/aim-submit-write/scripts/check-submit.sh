@@ -17,7 +17,9 @@ mkdir -p "$id/check-logs"
 check() {
   n="$(grep -c '^- ' "$f")"
   [ "$n" -ge 1 ] && [ "$n" -le 8 ] || echo "LỖI: có $n gạch đầu dòng, cần 1 đến 8"
-  grep -nE '\[[^]]*\]|<<|>>|TODO|xxx|\?\?\?' "$f" | sed 's/^/LỖI: còn placeholder ở dòng /'
+  # Bỏ ngoặc của link markdown [chữ](url) trước khi tìm chỗ trống; chữ trong link vẫn được soát
+  sed -E 's#\[([^][]*)\]\((https?://[^()]*)\)#\1 \2#g' "$f" \
+    | grep -nE '\[[^]]*\]|<<|>>|TODO|xxx|\?\?\?' | sed 's/^/LỖI: còn placeholder ở dòng /'
   if [ -f "$id/RESULT.md" ]; then
     for x in $(grep -oE '[0-9]+/[0-9]+' "$f" | sort -u); do
       grep -qw "$x" "$id/RESULT.md" || echo "LỖI: số $x không có trong $id/RESULT.md"

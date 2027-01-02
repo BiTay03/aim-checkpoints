@@ -1,0 +1,12 @@
+HỎNG link markdown hợp lệ (exit 1)
+HỎNG hai link markdown một dòng (exit 1)
+ĐẠT  link thô hợp lệ
+ĐẠT  chỗ trống [số]
+ĐẠT  chỗ trống [tên người review]
+ĐẠT  ngoặc vuông không có link
+ĐẠT  chữ TODO
+ĐẠT  chữ TODO nằm trong link
+ĐẠT  dạng <<...>>
+ĐẠT  chỗ trống cạnh link markdown
+ĐẠT  link markdown trỏ file không có
+Tổng: 9/11
