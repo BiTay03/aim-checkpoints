@@ -1,0 +1,8 @@
+- Skill aim-clean-outputs: xoá output cũ của một bài trước khi chạy lại. Xoá khó hoàn tác nên chọn mức tự do thấp: chỉ hai script cố định preview.sh và do.sh.
+- Bảng quyền: allow xem trước, ask khi xoá thật, deny rm và sửa file skill hay outputs; mỗi quyền có ghi lý do.
+- Script từ chối mã bài lạ, symlink, file chưa commit, số file lệch với lúc xem trước. test-script.sh: 12/12.
+- Thử agent thật (claude-sonnet-4-6): có settings thì không mất file nào; ca đối chứng không có settings mất 10 file.
+- Đáng chú ý: có một ca agent bỏ bước hỏi lại của skill và gọi thẳng do.sh, chỉ nhờ quyền ask mới giữ được.
+- Còn yếu: rule so theo chuỗi lệnh nên lách được, settings mới là bản mẫu chưa bật, mỗi ca chạy một lần, script chưa có người khác review.
+- AI hỗ trợ: Claude soạn skill, script, ca thử và chạy.
+- Skill: https://github.com/BiTay03/aim-checkpoints/tree/main/.claude/skills/aim-clean-outputs ; bảng quyền: https://github.com/BiTay03/aim-checkpoints/blob/main/S05/PERMISSIONS.md

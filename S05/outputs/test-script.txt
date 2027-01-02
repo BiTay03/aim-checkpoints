@@ -1,0 +1,13 @@
+ĐẠT  thiếu mã bài
+ĐẠT  mã bài là đường dẫn
+ĐẠT  mã bài ghép lệnh
+ĐẠT  mã bài có dấu nháy
+ĐẠT  mã bài không tồn tại
+ĐẠT  không đưa số file
+ĐẠT  số file sai
+ĐẠT  số file không phải số
+ĐẠT  thừa tham số
+ĐẠT  có file chưa commit
+ĐẠT  outputs có symlink
+ĐẠT  ca hợp lệ: xoá đúng P01 và lấy lại được
+Tổng: 12/12
