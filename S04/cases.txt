@@ -1,0 +1,24 @@
+aim-submit-check	P01 nộp được chưa?
+aim-submit-check	Soát giúp mình bài P03 trước khi gửi mentor
+aim-submit-check	Bài S03 còn thiếu gì không?
+aim-submit-check	Chấm thử P02 xem mentor có trả bài không
+aim-submit-check	Số trong SUBMIT của P03 có khớp RESULT không?
+aim-submit-check	Mình sắp bấm nộp S01, xem lại giúp
+aim-submit-check	precheck S04
+aim-submit-check	SUBMIT.md của P01 có ổn chưa hay còn chỗ trống?
+aim-submit-write	Viết SUBMIT.md cho S04
+aim-submit-write	Soạn phần nộp cho bài P03 giúp mình
+aim-submit-write	SUBMIT của P02 dài quá, rút gọn lại
+aim-submit-write	Sửa câu khai AI trong SUBMIT.md của P01
+aim-submit-write	Viết lại ô "Bạn đã làm thế nào" cho S03
+aim-submit-write	Cập nhật SUBMIT S03 là đã có bạn Nam review
+aim-submit-write	draft the SUBMIT.md for S01
+aim-submit-write	Phần nộp P01 đọc khô quá, viết tự nhiên hơn
+none	Giải thích few-shot là gì
+none	Điền form nộp S03 trên AIM giúp mình
+none	Bấm nút Nộp bài cho S01
+none	Tiêu chí thứ hai của P03 nghĩa là gì?
+none	Làm bài S05
+none	Chạy lại bash run.sh trong S03
+none	Commit và push thư mục S04
+none	Review code trong P02/report.sh
