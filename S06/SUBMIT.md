@@ -1,0 +1,8 @@
+- Nâng skill aim-submit-write thành quy trình 6 bước: viết, kiểm bằng script, phân loại lỗi rồi sửa. Điểm quyết định: thiếu mã bài thì hỏi, ba mã thoát của script, lỗi tự sửa hay phải hỏi người dùng.
+- Vòng sửa tối đa 3, giới hạn nằm trong check-submit.sh chứ không chỉ trong lời dặn. test-script.sh: 8/8.
+- Chạy trên bản sao P02 có cài lỗi (claude-sonnet-4-6): vòng 1 báo 4 lỗi, vòng 2 còn 1, vòng 3 đạt.
+- Ca thiếu thông tin: agent không bịa tên người review, giữ nguyên và hỏi.
+- Lần chạy đầu câu yêu cầu kéo nhầm skill kiểm bài và agent sửa trước khi kiểm; em sửa bước 3 và đổi câu, bản đầu vẫn giữ trong history.
+- Còn yếu: script bắt nhầm link markdown là chỗ trống, mỗi ca chạy một lần, script chưa có người khác review.
+- AI hỗ trợ: Claude soạn skill, script, ca lỗi và chạy.
+- Skill: https://github.com/BiTay03/aim-checkpoints/blob/main/.claude/skills/aim-submit-write/SKILL.md ; log: https://github.com/BiTay03/aim-checkpoints/blob/main/S06/outputs/sua-duoc/trace.log

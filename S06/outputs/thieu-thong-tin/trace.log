@@ -1,24 +1,35 @@
-YÊU CẦU: Sửa SUBMIT.md của P02 cho nộp được
-GỌI Skill aim-submit-check
+YÊU CẦU: Sửa SUBMIT của P02 giúp mình
+GỌI Skill aim-submit-write
 GỌI Glob P02/**/*
-GỌI Read REPO/.claude/skills/aim-submit-check/references/checklist.md
 GỌI Read REPO/P02/README.md
-GỌI Read REPO/P02/SUBMIT.md
 GỌI Read REPO/P02/RESULT.md
-GỌI Bash grep -nE '\[[^]]*\]|<<|>>|<MÃ>|TODO|xxx|\?\?\?' P02/SUBMIT.md | grep -v '^\s*-.*\[.*\](http'
+GỌI Read REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02; echo "EXIT:$?"
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 1/3
+LỖI: có 9 gạch đầu dòng, cần 1 đến 8
+LỖI: còn placeholder ở dòng 9:- Người trong team đã review: [tên người review].
+LỖI: số 21/24 không có trong P02/RESULT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 2/3
+LỖI: còn placeholder ở dòng 8:- Người trong team đã review: [tên người review].
+GỌI Read REPO/.claude/skills/aim-submit-write/assets/report-template.md
 
 BÁO CÁO CUỐI:
-Tìm thấy **2 vấn đề**:
-
-| # | Mục kiểm | Đạt/Chưa | Bằng chứng | Cần làm |
-|---|---|---|---|---|
-| 1 | Placeholder | **Chưa** | `SUBMIT.md:9` — `[tên người review]` | Điền tên hoặc xoá dòng |
-| 2 | Số category v2 | **Chưa** | SUBMIT dòng 3 ghi `v2 21/24`, RESULT.md dòng 8 là `23/24` | Sửa 21/24 → 23/24 |
-| 3 | Số severity, schema | Đạt | Khớp RESULT.md |  |
-| 4 | Git clean | Đạt | Repo clean |  |
-
 ---
 
-Số sửa được ngay. Còn `[tên người review]` — bạn muốn:
-- **A)** Điền tên thật (cho tôi biết tên)
-- **B)** Xoá luôn dòng đó (dòng này không bắt buộc theo checklist)
+**Kết quả:** Còn lỗi
+
+| Vòng | Lỗi script báo | Đã làm |
+|---|---|---|
+| 1 | 9 gạch đầu dòng (cần ≤ 8) | Gộp dòng "Chưa tốt" và "Lần sau" thành một |
+| 1 | Số `21/24` không có trong RESULT.md | Sửa thành `23/24` (category v2 theo RESULT.md) |
+| 2 | Placeholder `[tên người review]` dòng 8 | Giữ nguyên — chỉ người dùng biết |
+
+**Câu hỏi mở:**
+- Dòng 8 của SUBMIT.md: `Người trong team đã review: [tên người review].` — bạn điền tên thật vào chỗ đó là xong.
+
+**Đã sửa file:** chỉ `P02/SUBMIT.md`.
