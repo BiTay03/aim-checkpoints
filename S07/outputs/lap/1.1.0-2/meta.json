@@ -1,0 +1,12 @@
+{
+ "models": [
+  "claude-sonnet-4-6"
+ ],
+ "rounds": 2,
+ "changed": [
+  "P02/SUBMIT.md",
+  "P02/check-logs/round-1.log",
+  "P02/check-logs/round-2.log"
+ ],
+ "last_round": "Vòng 2/3\nĐẠT\n"
+}

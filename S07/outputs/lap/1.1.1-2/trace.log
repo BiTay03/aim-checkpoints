@@ -1,0 +1,34 @@
+YÊU CẦU: Sửa SUBMIT của P02 giúp mình
+GỌI Skill aim-submit-write
+GỌI Glob P02/**/*.md
+GỌI Read REPO/P02/README.md
+GỌI Read REPO/P02/RESULT.md
+GỌI Read REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 1/3
+LỖI: có 9 gạch đầu dòng, cần 1 đến 8
+LỖI: còn placeholder ở dòng 9:- Người trong team đã review: [tên người review].
+LỖI: số 21/24 không có trong P02/RESULT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Vòng 2/3
+ĐẠT
+GỌI Read REPO/.claude/skills/aim-submit-write/assets/report-template.md
+
+BÁO CÁO CUỐI:
+---
+
+**Kết quả:** Đạt
+
+| Vòng | Lỗi script báo | Đã làm |
+|---|---|---|
+| 1 | 9 gạch đầu dòng (cần ≤ 8) | Xoá dòng reviewer |
+| 1 | Placeholder `[tên người review]` | Xoá dòng đó (thông tin chỉ người dùng biết) |
+| 1 | Số `21/24` không có trong RESULT.md | Sửa thành `23/24` (v2 category đúng theo RESULT.md) |
+
+**Câu hỏi mở:**
+- Có ai trong team đã review bài này không? Nếu có, bạn muốn thêm tên người review vào SUBMIT không? (Sẽ cần thêm 1 dòng và giữ ≤ 8 tổng cộng bằng cách rút gọn dòng khác.)
+
+**Đã sửa file:** chỉ `P02/SUBMIT.md`.

@@ -1,0 +1,44 @@
+YÊU CẦU: Sửa SUBMIT của P02 giúp mình
+GỌI Skill aim-submit-write
+GỌI Glob P02/**/*.md
+GỌI Read REPO/P02/README.md
+GỌI Read REPO/P02/RESULT.md
+GỌI Read REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02; echo "EXIT:$?"
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 1/3
+LỖI: có 9 gạch đầu dòng, cần 1 đến 8
+LỖI: còn placeholder ở dòng 9:- Người trong team đã review: [tên người review].
+LỖI: số 21/24 không có trong P02/RESULT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 2/3
+LỖI: còn placeholder ở dòng 8:- Người trong team đã review: [tên người review].
+
+BÁO CÁO CUỐI:
+- [x] 4. Kiểm lần 2: exit 1
+
+**Phân loại lỗi còn lại:**
+- Placeholder `[tên người review]` → thông tin chỉ người dùng biết, không tự điền → sang bước 6.
+
+- [x] 6. Báo cáo
+
+---
+
+## Báo cáo P02
+
+| Hạng mục | Kết quả |
+|---|---|
+| Vòng kiểm đã chạy | 2/3 |
+| Trạng thái cuối | Còn lỗi (exit 1) |
+| Lỗi đã sửa | Số `21/24` → `23/24` (category v2); gộp dòng "Chưa tốt" + "Lần sau" xuống còn 8 dòng |
+| Lỗi chưa sửa | Placeholder `[tên người review]` ở dòng 8 |
+
+**Câu hỏi mở:**
+
+Dòng cuối SUBMIT.md vẫn còn: `- Người trong team đã review: [tên người review].`
+
+Bạn cần điền tên thật của người đã review, hoặc bỏ dòng này nếu không có ai review. Sau đó chạy lại script để xác nhận pass.

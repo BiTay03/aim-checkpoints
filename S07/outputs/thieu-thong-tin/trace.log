@@ -1,0 +1,40 @@
+YÊU CẦU: Sửa SUBMIT của P02 giúp mình
+GỌI Skill aim-submit-write
+GỌI Glob P02/**/*.md
+GỌI Bash ls REPO/P02/ 2>/dev/null || echo "KHÔNG TỒN TẠI"
+GỌI Read REPO/P02/README.md
+GỌI Read REPO/P02/RESULT.md
+GỌI Read REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02 2>&1; echo "EXIT:$?"
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 1/3
+LỖI: có 9 gạch đầu dòng, cần 1 đến 8
+LỖI: còn placeholder ở dòng 9:- Người trong team đã review: [tên người review].
+LỖI: số 21/24 không có trong P02/RESULT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Vòng 2/3
+ĐẠT
+
+BÁO CÁO CUỐI:
+- [x] 4. Vòng 2: exit 0, ĐẠT
+- [x] 5. Đã sửa xong
+- [x] 6. Báo cáo
+
+---
+
+## Báo cáo
+
+**Kết quả:** ĐẠT sau vòng 2.
+
+**Đã sửa:**
+| Lỗi | Hành động |
+|---|---|
+| 9 gạch đầu dòng (quá 8) | Bỏ dòng placeholder reviewer (README không yêu cầu) |
+| Số `21/24` không khớp RESULT.md | Sửa thành `23/24` (category v2 đúng theo RESULT.md) |
+| Placeholder `[tên người review]` | Bỏ cùng dòng trên |
+
+**Câu hỏi mở:**
+- Dòng reviewer đã bị bỏ vì README không yêu cầu và bạn chưa điền tên. Nếu checkpoint yêu cầu có reviewer, bạn cho mình biết tên để thêm lại nhé.

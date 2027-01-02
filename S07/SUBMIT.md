@@ -1,0 +1,8 @@
+- Phát hành skill aim-submit-write 1.1.1 qua PR https://github.com/BiTay03/aim-checkpoints/pull/1 ; PR đang chờ người trong team review.
+- Thay đổi: script kiểm không còn coi link markdown là chỗ để trống. Tăng Patch vì quy trình và description giữ nguyên.
+- Có người phụ trách và phiên bản trong metadata, CHANGELOG.md, đánh giá từng bản trong evals/, quy định ngừng bản cũ.
+- Ca kiểm script: 1.1.0 đạt 9/11, 1.1.1 đạt 11/11.
+- Lỗi còn lại: khi thiếu tên người review, agent chỉ giữ dòng đó và hỏi 2/4 lần (claude-sonnet-4-6), cả bản cũ lẫn mới; dự định sửa ở 1.2.0.
+- Không chạy lại eval trigger vì description không đổi. Chỉ một skill có changelog.
+- AI hỗ trợ: Claude soạn thay đổi, changelog, mô tả PR và chạy đánh giá.
+- Changelog: https://github.com/BiTay03/aim-checkpoints/blob/s07-submit-write-1.1.1/.claude/skills/aim-submit-write/CHANGELOG.md
