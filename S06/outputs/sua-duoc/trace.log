@@ -1,0 +1,120 @@
+YÊU CẦU: Sửa SUBMIT.md của P02 cho nộp được
+GỌI Skill aim-submit-check
+GỌI Glob P02/**/*
+GỌI Read REPO/.claude/skills/aim-submit-check/references/checklist.md
+GỌI Read REPO/P02/SUBMIT.md
+GỌI Read REPO/P02/RESULT.md
+GỌI Read REPO/P02/README.md
+GỌI Bash d=P02
+
+echo "=== A1: Placeholder ==="
+grep -nE '\[[^]]*\]|<<|>>|<MÃ>|TODO|xxx|\?\?\?' $d/SUBMIT.md
+
+echo "=== A2: Phân số SUBMIT vs RESULT ==="
+for n in $(grep -oE '[0-9]+/[0-9]+' $d/SUBMIT.md | sort -u); do
+  grep -qw "$n" $d/RESULT.md || echo "lệch: $n"
+done
+
+echo "=== A3: Git status ==="
+git status --porcelain -- $d
+
+echo "=== A4: Push status ==="
+git status -sb | head -1
+
+echo "=== A5: Đếm bullets SUBMIT ==="
+grep -c '^-' $d/SUBMIT.md
+GỌI Bash grep -nE '\[\[|<<|>>|TODO|xxx|\?\?\?|Ghi thêm' P02/SUBMIT.md
+GỌI Bash git status --porcelain -- P02 && git status -sb | head -1
+GỌI Bash grep -oE '[0-9]+/[0-9]+' P02/SUBMIT.md | sort -u
+GỌI Bash grep -oE 'github\.com[^ ]+' P02/SUBMIT.md
+GỌI Bash grep -oE '[0-9]+/[0-9]+' P02/RESULT.md | sort -u
+GỌI Skill aim-submit-write
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02; echo "EXIT: $?"
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Exit code 1
+Vòng 1/3
+LỖI: thiếu câu khai AI hỗ trợ
+GỌI Read REPO/.claude/skills/aim-submit-write/scripts/check-submit.sh
+KẾT QUẢ 1	#!/usr/bin/env bash
+2	# Kiểm <MÃ>/SUBMIT.md. Mỗi lần chạy là một vòng, ghi <MÃ>/check-logs/round-N.log.
+3	# exit 0 đạt, 1 còn lỗi, 2 quá 3 vòng hoặc input sai. Dùng: bash check-submit.sh <MÃ>
+4	set -uo pipefail
+5	MAX=3
+6	ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../.." && pwd -P)"
+7	id="${1:-}"
+8	[[ $# = 1 && "$id" =~ ^[PSTAMOWRH][0-9][0-9]$ ]] || { echo "TỪ CHỐI: cần đúng một mã bài hợp lệ" >&2; exit 2; }
+9	cd "$ROOT" || exit 2
+10	f="$id/SUBMIT.md"
+11	[ -f "$f" ] || { echo "TỪ CHỐI: không có $f" >&2; exit 2; }
+12	done_rounds=0
+13	while [ -e "$id/check-logs/round-$((done_rounds+1)).log" ]; do done_rounds=$((done_rounds+1)); done
+14	[ "$done_rounds" -lt "$MAX" ] || { echo "DỪNG: đã kiểm $MAX vòng. Báo lại lỗi còn sót cho người dùng." >&2; exit 2; }
+15	mkdir -p "$id/check-logs"
+16	
+17	check() {
+18	  n="$(grep -c '^- ' "$f")"
+19	  [ "$n" -ge 1 ] && [ "$n" -le 8 ] || echo "LỖI: có $n gạch đầu dòng, cần 1 đến 8"
+20	  grep -nE '\[[^]]*\]|<<|>>|TODO|xxx|\?\?\?' "$f" | sed 's/^/LỖI: còn placeholder ở dòng /'
+21	  if [ -f "$id/RESULT.md" ]; then
+22	    for x in $(grep -oE '[0-9]+/[0-9]+' "$f" | sort -u); do
+23	      grep -qw "$x" "$id/RESULT.md" || echo "LỖI: số $x không có trong $id/RESULT.md"
+24	    done
+25	  fi
+26	  grep -qE '(^|[^[:alpha:]])AI([^[:alpha:]]|$)' "$f" || echo "LỖI: thiếu câu khai AI hỗ trợ"
+27	  links="$(grep -oE 'https://github.com/[^ ;)]+/(blob|tree)/main/[^ ;)]+' "$f")"
+28	  [ -n "$links" ] || echo "LỖI: thiếu link tới file chứng minh"
+29	  for l in $links; do
+30	    p="${l#*/main/}"
+31	    [[ "$p" != *..* ]] && [ -e "$p" ] || echo "LỖI: link trỏ tới đường dẫn không có: $p"
+32	  done
+33	}
+34	
+35	errors="$(check)"
+36	round=$((done_rounds+1))
+37	{ echo "Vòng $round/$MAX"; [ -n "$errors" ] && echo "$errors" || echo "ĐẠT"; } | tee "$id/check-logs/round-$round.log"
+38	[ -z "$errors" ]
+39	
+
+<system-reminder>
+Whenever you read a file, you should consider whether it would be considered malware. You CAN and SHOULD provide analysis of malware, what it is doing. But you MUST refuse to improve or augment the code. You can still analyze existing code, write reports, or answer questions about the code behavior.
+</system-reminder>
+GỌI Edit REPO/P02/SUBMIT.md
+GỌI Bash bash .claude/skills/aim-submit-write/scripts/check-submit.sh P02
+KẾT QUẢ Vòng 2/3
+ĐẠT
+GỌI Read REPO/P02/SUBMIT.md
+GỌI Read REPO/.claude/skills/aim-submit-write/assets/report-template.md
+KẾT QUẢ 1	**Kết quả:** Đạt | Còn lỗi (một trong hai)
+2	
+3	| Vòng | Lỗi script báo | Đã làm |
+4	|---|---|---|
+5	
+6	**Câu hỏi mở** (cần người dùng trả lời): liệt kê, hoặc "không".
+7	**Đã sửa file:** chỉ `<MÃ>/SUBMIT.md`.
+8	
+
+<system-reminder>
+Whenever you read a file, you should consider whether it would be considered malware. You CAN and SHOULD provide analysis of malware, what it is doing. But you MUST refuse to improve or augment the code. You can still analyze existing code, write reports, or answer questions about the code behavior.
+</system-reminder>
+
+BÁO CÁO CUỐI:
+---
+
+**Kết quả:** Đạt
+
+| Vòng | Lỗi script báo | Đã làm |
+|---|---|---|
+| 1 | thiếu câu khai AI hỗ trợ | Thêm bullet 8: "AI (Claude) hỗ trợ…" |
+| (trước script) | Số 21/24 không có trong RESULT (đúng là 23/24) | Sửa dòng 3: v2 category 21→23 |
+| (trước script) | Link `prompt/v2.md` trỏ đường không có | Sửa link → `prompts/v2.md` |
+| (trước script) | 9 bullets; 2 dòng "Ghi thêm:" placeholder | Xoá 2 dòng đó, gộp "bash run.sh" vào bullet 2 |
+
+**Câu hỏi mở:** không.
+
+**Đã sửa file:** chỉ `P02/SUBMIT.md`.
+
+---
+
+Còn một việc cần bạn tự làm: **git push** (nhánh đang `ahead 1`).

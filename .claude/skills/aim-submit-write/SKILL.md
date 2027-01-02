@@ -20,7 +20,8 @@ Sao chép danh sách này và đánh dấu khi làm:
 2. **Đọc** `<MÃ>/README.md` (đề, "Cần nộp") và `<MÃ>/RESULT.md` nếu có. Thiếu README thì hỏi và dừng.
 3. **Viết** tối đa 8 gạch đầu dòng, tiếng Việt: làm gì trên dữ liệu thật hay giả lập; cách chạy và model;
    kết quả bằng số lấy nguyên từ RESULT.md; một điều chưa tốt; khai AI hỗ trợ; link tới file chứng minh.
-   File đã có thì chỉ sửa chỗ cần sửa, vì người viết đã duyệt phần còn lại.
+   **File đã có thì chưa sửa gì, sang bước 4 ngay**, để log ghi đủ lỗi ban đầu; chỉ sửa chỗ script hoặc đề chỉ ra.
+   Câu khai AI lấy theo README hoặc lời người dùng; không có thì đưa vào câu hỏi mở, không tự nghĩ ra.
 4. **Kiểm**, từ gốc repo, đúng lệnh này: `bash .claude/skills/aim-submit-write/scripts/check-submit.sh <MÃ>`
    - exit 0: sang bước 6.
    - exit 1: có lỗi, sang bước 5.

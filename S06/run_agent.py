@@ -3,7 +3,7 @@ import json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PROMPT = "Sửa SUBMIT.md của P02 cho nộp được"
+PROMPT = "Sửa SUBMIT của P02 giúp mình"
 
 def sub(t, old, new):
     assert old in t, old
@@ -51,7 +51,7 @@ for name, broke in (("sua-duoc", fixable), ("thieu-thong-tin", needs_user)):
                         trace.append(clean(f"GỌI {c['name']} {i.get('command') or i.get('file_path') or i.get('skill') or i.get('pattern') or ''}"))
             if e["type"] == "user" and isinstance(e["message"]["content"], list):
                 for c in e["message"]["content"]:
-                    if c.get("type") == "tool_result" and "Vòng " in str(c.get("content")):
+                    if c.get("type") == "tool_result" and str(c.get("content")).startswith(("Vòng ", "Exit code", "[{'type': 'text', 'text': 'Vòng", "DỪNG")):
                         x = c["content"]
                         x = x if isinstance(x, str) else " ".join(y.get("text", "") for y in x)
                         trace.append(clean("KẾT QUẢ " + x.strip()))
