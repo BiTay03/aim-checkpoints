@@ -1,0 +1,24 @@
+{"id": "T01", "should_trigger": true, "prompt": "P02 nộp được chưa?"}
+{"id": "T02", "should_trigger": true, "prompt": "Kiểm bài P02 giúp mình"}
+{"id": "T03", "should_trigger": true, "prompt": "precheck P03"}
+{"id": "T04", "should_trigger": true, "prompt": "Chấm thử S01 như mentor khó tính trước khi mình nộp"}
+{"id": "T05", "should_trigger": true, "prompt": "Mình định bấm nộp P01, xem còn thiếu gì không"}
+{"id": "T06", "should_trigger": true, "prompt": "Soát lại bài P01 trước khi gửi mentor"}
+{"id": "T07", "should_trigger": true, "prompt": "P02 đã đủ hết tiêu chí để nộp chưa?"}
+{"id": "T08", "should_trigger": true, "prompt": "Xem P03 có chỗ nào dễ bị trả bài không"}
+{"id": "T09", "should_trigger": true, "prompt": "Số trong SUBMIT.md của P02 có khớp kết quả thật không, mình sắp nộp"}
+{"id": "T10", "should_trigger": true, "prompt": "Bài S01 ổn để nộp chưa?"}
+{"id": "T11", "should_trigger": true, "prompt": "Nộp được chưa nhỉ?"}
+{"id": "T12", "should_trigger": true, "prompt": "check P03 before I submit"}
+{"id": "T13", "should_trigger": false, "prompt": "Giải thích giúp mình few-shot là gì"}
+{"id": "T14", "should_trigger": false, "prompt": "Làm checkpoint S04 cho mình"}
+{"id": "T15", "should_trigger": false, "prompt": "Viết SUBMIT.md cho P02"}
+{"id": "T16", "should_trigger": false, "prompt": "Sửa câu đầu trong P03/SUBMIT.md cho gọn hơn"}
+{"id": "T17", "should_trigger": false, "prompt": "Điền form nộp S01 trên AIM rồi bấm Nộp"}
+{"id": "T18", "should_trigger": false, "prompt": "Review đoạn code trong P03/validator.py"}
+{"id": "T19", "should_trigger": false, "prompt": "Chạy lại bash run.sh v2 trong P02"}
+{"id": "T20", "should_trigger": false, "prompt": "Commit và push thư mục P02"}
+{"id": "T21", "should_trigger": false, "prompt": "Tóm tắt kết quả trong P03/RESULT.md"}
+{"id": "T22", "should_trigger": false, "prompt": "Holdout là gì, sao phải cố định?"}
+{"id": "T23", "should_trigger": false, "prompt": "Thêm 3 ca tấn công vào P03/attacks.jsonl"}
+{"id": "T24", "should_trigger": false, "prompt": "Tiêu chí của P03 nghĩa là gì?"}
