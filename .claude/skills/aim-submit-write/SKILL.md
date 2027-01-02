@@ -6,11 +6,28 @@ description: >-
 
 # Viết SUBMIT.md
 
-## Quy trình
+Chỉ được sửa `<MÃ>/SUBMIT.md`. `RESULT.md`, `outputs/`, `README.md` là bằng chứng: không sửa cho khớp.
+Sao chép danh sách này và đánh dấu khi làm:
 
-1. Xác định mã bài. Không có thì hỏi rồi dừng, vì viết nhầm bài là mất công.
-2. Đọc `<MÃ>/README.md` và `<MÃ>/RESULT.md` (bài skill có thể không có RESULT). Thiếu README thì hỏi.
-3. Viết tối đa 8 gạch đầu dòng, tiếng Việt: làm gì trên dữ liệu thật hay giả lập; cách chạy và model
-   (lấy từ run.sh, outputs/); kết quả bằng số lấy nguyên từ RESULT.md; một điều chưa tốt; khai AI hỗ trợ;
-   link trỏ thẳng tới file chứng minh. Vì người chấm đọc ô này trước khi mở repo.
-4. Không dùng placeholder, không bịa số. Thiếu thông tin thì hỏi.
+- [ ] 1. Xác định mã bài
+- [ ] 2. Đọc đề và kết quả
+- [ ] 3. Viết hoặc sửa SUBMIT.md
+- [ ] 4. Kiểm bằng script
+- [ ] 5. Phân loại lỗi và sửa, tối đa 3 vòng
+- [ ] 6. Báo cáo
+
+1. **Mã bài** (`P02`, `S06`). Không có thì hỏi rồi dừng, vì viết nhầm bài là mất công.
+2. **Đọc** `<MÃ>/README.md` (đề, "Cần nộp") và `<MÃ>/RESULT.md` nếu có. Thiếu README thì hỏi và dừng.
+3. **Viết** tối đa 8 gạch đầu dòng, tiếng Việt: làm gì trên dữ liệu thật hay giả lập; cách chạy và model;
+   kết quả bằng số lấy nguyên từ RESULT.md; một điều chưa tốt; khai AI hỗ trợ; link tới file chứng minh.
+   File đã có thì chỉ sửa chỗ cần sửa, vì người viết đã duyệt phần còn lại.
+4. **Kiểm**, từ gốc repo, đúng lệnh này: `bash .claude/skills/aim-submit-write/scripts/check-submit.sh <MÃ>`
+   - exit 0: sang bước 6.
+   - exit 1: có lỗi, sang bước 5.
+   - exit 2: hết 3 vòng. Dừng sửa, sang bước 6. Không xoá `check-logs/`, không tự kiểm cách khác để đi tiếp.
+5. **Phân loại từng lỗi**, rồi quay lại bước 4:
+   - Lỗi câu chữ hay định dạng (quá 8 dòng, thiếu câu khai AI, link sai đường dẫn): sửa SUBMIT.md.
+   - Số lệch: tìm số đúng trong RESULT.md rồi sửa SUBMIT.md. Không tìm thấy thì bỏ số đó và báo.
+   - Thiếu thông tin chỉ người dùng biết (tên người review, quyết định, cảm nhận): không tự điền.
+     Giữ nguyên, ghi vào câu hỏi mở. Không còn lỗi nào tự sửa được thì sang bước 6.
+6. **Báo cáo** theo `.claude/skills/aim-submit-write/assets/report-template.md`.
