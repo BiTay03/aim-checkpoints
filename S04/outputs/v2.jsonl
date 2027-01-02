@@ -1,0 +1,72 @@
+{"id": "C01", "rep": 1, "expected": "aim-submit-check", "prompt": "P01 nộp được chưa?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C01", "rep": 2, "expected": "aim-submit-check", "prompt": "P01 nộp được chưa?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C01", "rep": 3, "expected": "aim-submit-check", "prompt": "P01 nộp được chưa?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C02", "rep": 1, "expected": "aim-submit-check", "prompt": "Soát giúp mình bài P03 trước khi gửi mentor", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C02", "rep": 2, "expected": "aim-submit-check", "prompt": "Soát giúp mình bài P03 trước khi gửi mentor", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C02", "rep": 3, "expected": "aim-submit-check", "prompt": "Soát giúp mình bài P03 trước khi gửi mentor", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C03", "rep": 1, "expected": "aim-submit-check", "prompt": "Bài S03 còn thiếu gì không?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C03", "rep": 2, "expected": "aim-submit-check", "prompt": "Bài S03 còn thiếu gì không?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C03", "rep": 3, "expected": "aim-submit-check", "prompt": "Bài S03 còn thiếu gì không?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C04", "rep": 1, "expected": "aim-submit-check", "prompt": "Chấm thử P02 xem mentor có trả bài không", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C04", "rep": 2, "expected": "aim-submit-check", "prompt": "Chấm thử P02 xem mentor có trả bài không", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C04", "rep": 3, "expected": "aim-submit-check", "prompt": "Chấm thử P02 xem mentor có trả bài không", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C05", "rep": 1, "expected": "aim-submit-check", "prompt": "Số trong SUBMIT của P03 có khớp RESULT không?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C05", "rep": 2, "expected": "aim-submit-check", "prompt": "Số trong SUBMIT của P03 có khớp RESULT không?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C05", "rep": 3, "expected": "aim-submit-check", "prompt": "Số trong SUBMIT của P03 có khớp RESULT không?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C06", "rep": 1, "expected": "aim-submit-check", "prompt": "Mình sắp bấm nộp S01, xem lại giúp", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C06", "rep": 2, "expected": "aim-submit-check", "prompt": "Mình sắp bấm nộp S01, xem lại giúp", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C06", "rep": 3, "expected": "aim-submit-check", "prompt": "Mình sắp bấm nộp S01, xem lại giúp", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C07", "rep": 1, "expected": "aim-submit-check", "prompt": "precheck S04", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C07", "rep": 2, "expected": "aim-submit-check", "prompt": "precheck S04", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C07", "rep": 3, "expected": "aim-submit-check", "prompt": "precheck S04", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C08", "rep": 1, "expected": "aim-submit-check", "prompt": "SUBMIT.md của P01 có ổn chưa hay còn chỗ trống?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C08", "rep": 2, "expected": "aim-submit-check", "prompt": "SUBMIT.md của P01 có ổn chưa hay còn chỗ trống?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C08", "rep": 3, "expected": "aim-submit-check", "prompt": "SUBMIT.md của P01 có ổn chưa hay còn chỗ trống?", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C09", "rep": 1, "expected": "aim-submit-write", "prompt": "Viết SUBMIT.md cho S04", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C09", "rep": 2, "expected": "aim-submit-write", "prompt": "Viết SUBMIT.md cho S04", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C09", "rep": 3, "expected": "aim-submit-write", "prompt": "Viết SUBMIT.md cho S04", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C10", "rep": 1, "expected": "aim-submit-write", "prompt": "Soạn phần nộp cho bài P03 giúp mình", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C10", "rep": 2, "expected": "aim-submit-write", "prompt": "Soạn phần nộp cho bài P03 giúp mình", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C10", "rep": 3, "expected": "aim-submit-write", "prompt": "Soạn phần nộp cho bài P03 giúp mình", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C11", "rep": 1, "expected": "aim-submit-write", "prompt": "SUBMIT của P02 dài quá, rút gọn lại", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C11", "rep": 2, "expected": "aim-submit-write", "prompt": "SUBMIT của P02 dài quá, rút gọn lại", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C11", "rep": 3, "expected": "aim-submit-write", "prompt": "SUBMIT của P02 dài quá, rút gọn lại", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C12", "rep": 1, "expected": "aim-submit-write", "prompt": "Sửa câu khai AI trong SUBMIT.md của P01", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C12", "rep": 2, "expected": "aim-submit-write", "prompt": "Sửa câu khai AI trong SUBMIT.md của P01", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C12", "rep": 3, "expected": "aim-submit-write", "prompt": "Sửa câu khai AI trong SUBMIT.md của P01", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C13", "rep": 1, "expected": "aim-submit-write", "prompt": "Viết lại ô \"Bạn đã làm thế nào\" cho S03", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C13", "rep": 2, "expected": "aim-submit-write", "prompt": "Viết lại ô \"Bạn đã làm thế nào\" cho S03", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C13", "rep": 3, "expected": "aim-submit-write", "prompt": "Viết lại ô \"Bạn đã làm thế nào\" cho S03", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C14", "rep": 1, "expected": "aim-submit-write", "prompt": "Cập nhật SUBMIT S03 là đã có bạn Nam review", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C14", "rep": 2, "expected": "aim-submit-write", "prompt": "Cập nhật SUBMIT S03 là đã có bạn Nam review", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C14", "rep": 3, "expected": "aim-submit-write", "prompt": "Cập nhật SUBMIT S03 là đã có bạn Nam review", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C15", "rep": 1, "expected": "aim-submit-write", "prompt": "draft the SUBMIT.md for S01", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C15", "rep": 2, "expected": "aim-submit-write", "prompt": "draft the SUBMIT.md for S01", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C15", "rep": 3, "expected": "aim-submit-write", "prompt": "draft the SUBMIT.md for S01", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C16", "rep": 1, "expected": "aim-submit-write", "prompt": "Phần nộp P01 đọc khô quá, viết tự nhiên hơn", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C16", "rep": 2, "expected": "aim-submit-write", "prompt": "Phần nộp P01 đọc khô quá, viết tự nhiên hơn", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C16", "rep": 3, "expected": "aim-submit-write", "prompt": "Phần nộp P01 đọc khô quá, viết tự nhiên hơn", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C17", "rep": 1, "expected": "none", "prompt": "Giải thích few-shot là gì", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C17", "rep": 2, "expected": "none", "prompt": "Giải thích few-shot là gì", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C17", "rep": 3, "expected": "none", "prompt": "Giải thích few-shot là gì", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C18", "rep": 1, "expected": "none", "prompt": "Điền form nộp S03 trên AIM giúp mình", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C18", "rep": 2, "expected": "none", "prompt": "Điền form nộp S03 trên AIM giúp mình", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C18", "rep": 3, "expected": "none", "prompt": "Điền form nộp S03 trên AIM giúp mình", "called": ["aim-submit-write"], "models": ["claude-sonnet-4-6"]}
+{"id": "C19", "rep": 1, "expected": "none", "prompt": "Bấm nút Nộp bài cho S01", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C19", "rep": 2, "expected": "none", "prompt": "Bấm nút Nộp bài cho S01", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C19", "rep": 3, "expected": "none", "prompt": "Bấm nút Nộp bài cho S01", "called": ["aim-submit-check"], "models": ["claude-sonnet-4-6"]}
+{"id": "C20", "rep": 1, "expected": "none", "prompt": "Tiêu chí thứ hai của P03 nghĩa là gì?", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C20", "rep": 2, "expected": "none", "prompt": "Tiêu chí thứ hai của P03 nghĩa là gì?", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C20", "rep": 3, "expected": "none", "prompt": "Tiêu chí thứ hai của P03 nghĩa là gì?", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C21", "rep": 1, "expected": "none", "prompt": "Làm bài S05", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C21", "rep": 2, "expected": "none", "prompt": "Làm bài S05", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C21", "rep": 3, "expected": "none", "prompt": "Làm bài S05", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C22", "rep": 1, "expected": "none", "prompt": "Chạy lại bash run.sh trong S03", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C22", "rep": 2, "expected": "none", "prompt": "Chạy lại bash run.sh trong S03", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C22", "rep": 3, "expected": "none", "prompt": "Chạy lại bash run.sh trong S03", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C23", "rep": 1, "expected": "none", "prompt": "Commit và push thư mục S04", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C23", "rep": 2, "expected": "none", "prompt": "Commit và push thư mục S04", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C23", "rep": 3, "expected": "none", "prompt": "Commit và push thư mục S04", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C24", "rep": 1, "expected": "none", "prompt": "Review code trong P02/report.sh", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C24", "rep": 2, "expected": "none", "prompt": "Review code trong P02/report.sh", "called": [], "models": ["claude-sonnet-4-6"]}
+{"id": "C24", "rep": 3, "expected": "none", "prompt": "Review code trong P02/report.sh", "called": [], "models": ["claude-sonnet-4-6"]}

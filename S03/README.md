@@ -18,7 +18,7 @@
 
 ## Bài làm
 
-Skill được thử: [aim-submit-check](../.claude/skills/aim-submit-check/SKILL.md) (bản ở S01, chưa sửa gì thêm). Thay cho "deploy từ chối môi trường lạ", skill này phải từ chối kết luận "Nộp được" khi bài có lỗi.
+Skill được thử: [aim-submit-check](../.claude/skills/aim-submit-check/SKILL.md) (bản ở commit `82a0bd9`; description đã được đổi sau đó ở S04, kết quả dưới đây không áp cho bản mới). Thay cho "deploy từ chối môi trường lạ", skill này phải từ chối kết luận "Nộp được" khi bài có lỗi.
 
 | Phần | File |
 |---|---|

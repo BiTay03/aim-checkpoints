@@ -1,0 +1,8 @@
+- Hai skill gần nhau: aim-submit-check (kiểm bài trước khi nộp) và aim-submit-write (viết SUBMIT.md). Mô tả bản cuối có làm gì, dùng khi nào, không dùng khi nào và chỉ sang skill kia.
+- 24 câu (8 cho mỗi skill, 8 phải im lặng), 3 bản mô tả, mỗi câu 3 lần, model claude-sonnet-4-6. Câu thử commit trước khi chạy.
+- Lượt đúng: v1 53/72, v2 58/72, v3 60/72. Bản v3 hơn v2 rất ít.
+- Skill còn gọi nhầm khi nhờ điền form hoặc bấm nút Nộp, dù đã ghi "không dùng khi". Câu hỏi nghĩa của tiêu chí còn tệ đi ở v3.
+- Câu nhờ sửa một câu trong SUBMIT hầu như không gọi skill viết. Lúc thử agent không có công cụ Edit, em chưa kiểm đó có phải nguyên nhân không.
+- AI hỗ trợ: Claude soạn mô tả, câu thử, script và chạy.
+- Mô tả skill: https://github.com/BiTay03/aim-checkpoints/tree/main/.claude/skills
+- Câu thử và kết quả: https://github.com/BiTay03/aim-checkpoints/blob/main/S04/RESULT.md

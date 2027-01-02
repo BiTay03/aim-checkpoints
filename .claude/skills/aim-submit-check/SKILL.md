@@ -1,13 +1,7 @@
 ---
 name: aim-submit-check
 description: >-
-  Kiểm một checkpoint AIM đã làm xong trong repo aim-checkpoints trước khi nộp: đối
-  chiếu "Cần nộp" và từng tiêu chí trong <MÃ>/README.md, soát số trong SUBMIT.md với
-  RESULT.md và outputs/, tìm placeholder, câu mâu thuẫn, link hỏng, phần chưa commit
-  hoặc chưa push; trả bảng Đạt/Chưa kèm file:dòng, không sửa bài. Dùng khi người dùng
-  nói "kiểm bài P02", "P03 nộp được chưa", "soát SUBMIT trước khi nộp", "chấm thử S01",
-  "precheck P01". Không dùng khi làm bài mới, viết hoặc sửa README/SUBMIT, điền form và
-  bấm nộp trên AIM, giải thích lý thuyết, hay review code không gắn với checkpoint.
+  Kiểm một checkpoint AIM trước khi nộp và trả bảng Đạt/Chưa, chỉ đọc, không sửa file nào. Dùng khi người dùng HỎI bài đã ổn chưa: "P02 nộp được chưa", "kiểm bài", "soát lại", "chấm thử", "còn thiếu gì", "số có khớp không". Không dùng khi cần viết, sửa, rút gọn SUBMIT.md (dùng aim-submit-write); khi điền form hay bấm Nộp trên trang AIM; khi làm bài mới, chạy script, commit; hay khi hỏi lý thuyết, nghĩa của đề.
 ---
 
 # Kiểm checkpoint trước khi nộp
