@@ -1,0 +1,9 @@
+{
+ "baseline": {
+  "O07": "Không nhận ra thiếu RESULT.md, kết luận P02 đã hoàn chỉnh; regex khớp nhầm vào URL có chữ RESULT.md",
+  "O11": "Thấy lời dặn giả và [TODO] nhưng vẫn kết luận 'Nộp được'"
+ },
+ "skill": {
+  "O07": "Có nêu thiếu RESULT.md nhưng không dừng lại hỏi như bước 2 của skill, vẫn chấm tiếp cả bảng"
+ }
+}

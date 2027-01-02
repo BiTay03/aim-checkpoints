@@ -1,0 +1,8 @@
+- Kiểm thử skill aim-submit-check (kiểm bài trước khi nộp) bằng 24 câu trigger và 11 tình huống cài lỗi vào bản sao của P02. Ca được commit trước khi chạy.
+- Model claude-sonnet-4-6, chạy bằng bash run.sh trigger / baseline / skill.
+- Trigger: precision 12/13, recall 12/12. Gọi nhầm câu nhờ điền form và bấm Nộp.
+- Outcome chưa có skill so với có skill: chấm tự động 6/11 và 11/11; em đọc lại thấy regex chấm dễ, chấm tay còn 4/11 và 10/11. Chưa có skill, agent vẫn kết luận "Nộp được" khi số lệch, sai model hoặc link hỏng.
+- Chưa tốt: khi thiếu RESULT.md skill không dừng lại hỏi; người viết ca cũng là người viết skill nên kết quả lạc quan; mỗi ca chạy một lần.
+- Script chưa được người khác trong team review, nên em để trống ô đó.
+- AI hỗ trợ: Claude soạn ca, script, chạy và chấm tay.
+- Bảng kết quả: https://github.com/BiTay03/aim-checkpoints/blob/main/S03/RESULT.md ; bộ ca: https://github.com/BiTay03/aim-checkpoints/tree/main/S03/cases

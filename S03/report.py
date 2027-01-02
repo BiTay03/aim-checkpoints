@@ -32,5 +32,14 @@ for c in cases:
                  f"| {yn(s['skill_called'])} | {yn(b['changed_files'])}/{yn(s['changed_files'])} |")
 tot = {m: sum(ok(c, runs[m][c["id"]]) for c in cases) for m in runs}
 lines += ["", f"- Chưa có skill: {tot['baseline']}/{len(cases)}", f"- Có skill: {tot['skill']}/{len(cases)}", ""]
+manual = json.loads((HERE / "manual.json").read_text(encoding="utf-8"))
+lines += ["## Chấm tay", "", "Đọc lại từng câu trả lời sau khi chạy. Chỉ liệt kê ca regex chấm Đạt nhưng đọc thì Chưa.", "",
+          "| Lượt | Ca | Lý do |", "|---|---|---|"]
+names = {"baseline": "Chưa có skill", "skill": "Có skill"}
+lines += [f"| {names[m]} | {i} | {why} |" for m, x in manual.items() for i, why in x.items()]
+by_id = {c["id"]: c for c in cases}
+lines += [""] + [f"- {names[m]}, sau chấm tay: {tot[m] - sum(ok(by_id[i], runs[m][i]) for i in manual[m])}/{len(cases)}" for m in runs]
+avg = {m: sum(len(r["tools"]) for r in runs[m].values()) / len(cases) for m in runs}
+lines += [f"- Số lần gọi tool trung bình mỗi ca: chưa có skill {avg['baseline']:.1f}, có skill {avg['skill']:.1f}", ""]
 (HERE / "RESULT.md").write_text("\n".join(lines), encoding="utf-8")
 print("\n".join(lines))
