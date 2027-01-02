@@ -1,0 +1,9 @@
+ĐẠT  thiếu mã bài
+ĐẠT  mã bài ghép lệnh
+ĐẠT  mã bài là đường dẫn
+ĐẠT  bài thật P02 qua
+ĐẠT  có lỗi, vòng 2
+ĐẠT  có lỗi, vòng 3
+ĐẠT  vòng 4 bị từ chối
+ĐẠT  sửa đúng rồi vẫn hết vòng
+Tổng: 8/8
